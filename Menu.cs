@@ -7,12 +7,16 @@ namespace smart_unit
     {
         public static void DisplayMainMenu()
         {
-            Console.WriteLine("============ SMART UNIT ============");
+            Console.WriteLine();
+            Console.WriteLine("====================================");
+            Console.WriteLine("       SMART UNIT CONVERTER");
+            Console.WriteLine("====================================");
             Console.WriteLine("1. Temperature Conversion");
             Console.WriteLine("2. Distance Conversion");
             Console.WriteLine("3. Weight Conversion");
             Console.WriteLine("4. Exit");
-            Console.WriteLine();
+            Console.WriteLine("====================================");
+            Console.Write("Enter your choice: ");
         }
     }
 }
