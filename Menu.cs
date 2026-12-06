@@ -9,7 +9,8 @@ namespace smart_unit
         {
             Console.WriteLine();
             Console.WriteLine("====================================");
-            Console.WriteLine("       SMART UNIT CONVERTER-MAIN");
+            Console.WriteLine("       SMART UNIT CONVERTER");
+            Console.WriteLine("       SMART UNIT CONVERTER-FEATURE");
             Console.WriteLine("====================================");
             Console.WriteLine("1. Temperature Conversion");
             Console.WriteLine("2. Distance Conversion");
