@@ -16,7 +16,7 @@ namespace smart_unit
             Console.WriteLine("3. Weight Conversion");
             Console.WriteLine("4. Exit");
             Console.WriteLine("====================================");
-            Console.Write("Enter your choice: ");
+            // Console.Write("Enter your choice: ");
         }
     }
 }
